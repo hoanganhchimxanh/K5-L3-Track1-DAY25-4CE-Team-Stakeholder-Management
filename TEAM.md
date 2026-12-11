@@ -23,6 +23,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Antigravity (Gemini) | Nguyễn Hoàng Anh dùng để tổng hợp thông tin dự án từ bài Day 23 & Day 24, lập kế hoạch chia việc (`chiaviec.md`), gợi ý cấu trúc ma trận stakeholder & chiến lược Bài 1 và đối chiếu tiêu chí `RUBRIC.md`. | Đối chiếu lại toàn bộ số liệu kinh tế/lộ trình với file gốc Day 23 (`3-lo-trinh-ba-tang.md`, `5-slide-lanh-dao.md`) và Day 24 (`slide-trinh-bay.md`), kiểm tra không bịa số liệu và đánh dấu rõ giả định cần xác minh trong pilot. |
 | Claude Code (Claude) | Nguyễn Thị Hồng Hạnh dùng để soạn nháp Bài 2, pitch cá nhân và phần đóng góp, dựa trên `README.md` và Bài 1. | Duyệt từng đoạn trước khi điền; đối chiếu số liệu với `README.md` và Bài 1, ghi rõ ngưỡng nào là giả định. |
 | Antigravity (Gemini) | Nguyễn Minh Quân dùng để đối chiếu yêu cầu đề bài/Rubric, phác thảo cấu trúc & sơ đồ thiết kế AI team (Bài 3), viết nháp pitch cá nhân và rà soát tính nhất quán với Bài 1, Bài 2. | Tự kiểm tra từng tiêu chí CP3.1–CP3.4 trong `RUBRIC.md`, đối chiếu tên vai trò với bảng RACI Bài 2 và số liệu/giả định với `README.md`, đảm bảo không bịa số liệu chưa đo. |
+| Antigravity (Gemini) | Nguyễn Ngọc Quang dùng để tổng hợp điểm Team Health 4 thành viên, soạn nháp Bài 4 (`report/team/04-team-health-growth.md`), đề xuất cá nhân 3 câu cho Trưởng phòng HR SME và rà soát chéo toàn bộ 4 bài theo `RUBRIC.md`. | Tự tính lại điểm trung bình và khoảng thấp–cao từ phiếu chấm 4 người, đối chiếu tên vai trò/ưu tiên tuyển dụng với Bài 2 & Bài 3, kiểm tra giới hạn 1 trang và đảm bảo mọi ngưỡng đều ghi rõ là giả định cần đo trong giai đoạn thử nghiệm. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -48,6 +49,6 @@ Mỗi thành viên điền đầy đủ mục của mình theo mẫu dưới đ�
 
 ### NguyenNgocQuang-2A202603773
 
-- **Công việc đã làm và phần bài phụ trách:** [điền]
-- **Bằng chứng đóng góp:** [điền tên file hoặc link commit]
-- **Điều đã học hoặc cách áp dụng vào dự án:** [điền]
+- **Công việc đã làm và phần bài phụ trách:** Phụ trách chính **Bài 4 · Team Health & Growth Plan** (`report/team/04-team-health-growth.md`): tổng hợp điểm 4 khía cạnh từ phiếu chấm cá nhân của 4 thành viên, phân tích chênh lệch lớn nhất ở Tiến độ (2–4), lập kế hoạch cải thiện 30 ngày gọn trong 1 trang, chọn năng lực cần nâng cho PM (trục Business, L1 → hướng tới L2) và gắn vị trí cần tuyển (Kỹ sư triển khai & dữ liệu) với Bài 3; viết đề xuất cá nhân 3 câu cho Trưởng phòng HR SME (`report/working/02-pitch-ca-nhan.md`), chấm điểm Team Health cá nhân (`report/working/04-diem-ca-nhan.md`) và rà soát chéo tính nhất quán toàn bộ 4 bài theo `RUBRIC.md`.
+- **Bằng chứng đóng góp:** `report/team/04-team-health-growth.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`, `TEAM.md`.
+- **Điều đã học hoặc cách áp dụng vào dự án:** Hiểu rằng giá trị lớn nhất của Team Health không nằm ở điểm trung bình mà ở **khoảng chênh lệch giữa các thành viên** — ở nhóm 4CE, chênh lệch 2 điểm ở Tiến độ (2–4) cho thấy sự khác biệt giữa "xong tài liệu nội bộ" và "sẵn sàng dữ liệu/pháp chế với 5 SME". Áp dụng ngay vào kế hoạch 30 ngày bằng cách đo tiến độ theo mốc xác nhận thực tế từ stakeholder (5/5 SME duyệt phạm vi và mẫu tệp xuất, 0 lỗi rò rỉ PII/200 CV) và gắn việc nâng năng lực Business của PM với báo cáo ROI ngày 60/90.
