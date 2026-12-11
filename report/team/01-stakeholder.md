@@ -1,23 +1,26 @@
 # Bài 1 · Sơ đồ stakeholder và chiến lược
 
-> Nộp 1 ảnh hoặc 1 trang. Cá nhân liệt kê ít nhất 6 stakeholder, sau đó nhóm thống nhất.
+> **Dự án:** Trợ lý AI sàng lọc CV kỹ thuật cho SME phần mềm (Nhóm 4CE · Giai đoạn chuẩn bị Pilot 90 ngày trên 5 SME, Mức 0 → Mức 1).  
+> **Phạm vi nộp:** 1 trang gồm ma trận ảnh hưởng – quan tâm (8 stakeholder phủ đủ 5 nhóm vai trò) và chiến lược hành động cho người ưu tiên.
 
 ## Ma trận ảnh hưởng – quan tâm
 
 | | Quan tâm thấp | Quan tâm cao |
 | --- | --- | --- |
-| **Ảnh hưởng cao** | Giữ hài lòng: [điền] | Quản lý chặt: [điền] |
-| **Ảnh hưởng thấp** | Theo dõi: [điền] | Thông tin đầy đủ: [điền] |
+| **Ảnh hưởng cao** | **Giữ hài lòng:**<br>• Giám đốc / Founder SME phần mềm *(ủng hộ có điều kiện)*<br>• Phụ trách Pháp chế & Bảo mật dữ liệu *(thận trọng · **Thận trọng 2 / Blocker tiềm năng**)*<br>• Quản trị ATS / IT nội bộ SME *(thận trọng)* | **Quản lý chặt:**<br>• Trưởng phòng HR SME *(ủng hộ · **Champion 1**)*<br>• Giám đốc sản phẩm / Ban lãnh đạo phát triển *(ủng hộ · **Champion 2**)*<br>• Tech Lead / Hiring Manager SME *(thận trọng · **Thận trọng 1**)* |
+| **Ảnh hưởng thấp** | **Theo dõi:**<br>• Ứng viên kỹ thuật Dev/QA/BA/PM *(trung lập)* | **Thông tin đầy đủ:**<br>• Chuyên viên tuyển dụng (HR Recruiter) SME *(ủng hộ)* |
 
-## Đánh giá và chiến lược
+*Cơ sở xếp trục:* **Ảnh hưởng cao** dựa trên quyền duyệt/dừng pilot, nắm ngân sách, nắm nguồn dữ liệu CV hoặc tiếng nói quyết định chất lượng kỹ thuật; **Quan tâm cao** dựa trên mức độ sử dụng hằng ngày, chịu KPI tuyển dụng/tài chính trực tiếp hoặc phải bỏ công chấm chéo trong pilot. *(Hiện chưa có Blocker phản đối hoàn toàn trước pilot; Pháp chế & Bảo mật là Blocker tiềm năng lớn nhất nếu không đạt 0 lỗi rò rỉ PII.)*
 
-Ghi ít nhất 6 người; xác định Top 2 Champion và Top 2 người thận trọng hoặc Blocker khi có, và hành động cụ thể cho những người quan trọng. Ghi rõ nhãn Champion hoặc thận trọng / Blocker; người không nằm trong bảng có thể ghi ngắn thái độ và được/mất cạnh tên trong ma trận.
+## Đánh giá và chiến lược (8 stakeholder · Top 2 Champion & Top 2 Thận trọng)
 
-| Người / vai trò | Nhóm · thái độ | Được / mất | Mối lo | Hành động tiếp theo | Khi nào |
+| Người / vai trò | Nhóm · thái độ | Được / mất | Mối lo cụ thể | Hành động tiếp theo | Khi nào |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
+| **Trưởng phòng HR SME** *(Người dùng & chủ quy trình)* | Quản lý chặt · Ủng hộ · **Champion 1** | **Được:** giảm thời gian lọc CV (mục tiêu ≤ 6 phút/CV), chuẩn hóa sơ tuyển.<br>**Mất:** tốn công bố trí HR chấm chéo bộ đề 200 CV và duyệt tay 100% ở Mức 0. | Pilot phát sinh thêm việc cho team HR nhưng không giảm được thời gian lọc như kỳ vọng. | Chốt khung năng lực 4 vị trí (Dev/QA/BA/PM), cam kết giới hạn Mức 0 trong 30 ngày và cùng ký tiêu chí cổng lên Mức 1 (HR sửa điểm > ±10đ < 15%). | Trước ngày 0 (tuần 1) & rà soát ngày 30 |
+| **Giám đốc sản phẩm / BLĐ phát triển** *(Người quyết định nội bộ)* | Quản lý chặt · Ủng hộ · **Champion 2** | **Được:** sản phẩm biên gộp 74,8%, LTV/CAC 6,3 lần nếu đạt quy mô.<br>**Mất:** rủi ro âm dòng tiền (NPV cơ sở −311,4 triệu; kịch bản xấu hết tiền tháng 9). | Đốt ngân sách mở rộng đội ngũ (180 triệu/tháng) khi chưa chứng minh được doanh thu ≥ 4,32 triệu/SME. | Trình gói pilot 90 ngày trên 5 SME kèm điều kiện dừng đo được vào ngày 90 và báo cáo tuần các ngưỡng cảnh báo kinh tế (CS9). | Trước khi khởi chạy pilot & mốc ngày 30/60/90 |
+| **Tech Lead / Hiring Manager SME** *(Người dùng & thẩm định kỹ thuật)* | Quản lý chặt · Thận trọng · **Thận trọng 1** | **Được:** ứng viên vào vòng trong sát yêu cầu kỹ thuật hơn, giảm phỏng vấn rác.<br>**Mất:** mất giờ làm dự án để chấm chéo bộ đề; rủi ro lọt ứng viên kém hoặc loại nhầm người giỏi. | AI không hiểu ngữ cảnh kỹ thuật, chấm điểm cảm tính, thiếu bằng chứng trích dẫn trong CV. | Mời Tech Lead đồng định nghĩa bộ đề chuẩn 200 CV, yêu cầu AI luôn kèm trích dẫn gốc và chốt ngưỡng khớp nhãn ≥ 90% mới mở Mức 1. | Tuần 1–4 (hoàn tất bộ đề trước ngày 30) |
+| **Phụ trách Pháp chế & Bảo mật (Legal / DPO)** *(Giữ cửa tuân thủ & bảo mật)* | Giữ hài lòng · Thận trọng · **Thận trọng 2 (Blocker tiềm năng)** | **Được:** kiểm soát luồng dữ liệu CV minh bạch, sẵn sàng tuân thủ Luật AI.<br>**Mất:** chịu trách nhiệm pháp lý nếu rò rỉ PII ứng viên hoặc phát sinh thiên vị tuyển dụng. | CV chứa PII gửi ra mô hình ngoài gây lộ lọt; hệ thống tuyển dụng AI thuộc nhóm rủi ro cao (Luật AI Điều 9, 11). | Gửi sơ đồ luồng ẩn danh PII (mục tiêu ≥ 99%, 0 lỗi rò rỉ/200 CV), báo cáo test 100 cặp CV chống thiên vị (< 3/100đ) và cơ chế tạm dừng tức thì. | Trước ngày 30 (PII) & ngày 45 (chống thiên vị) |
+| **Giám đốc / Founder SME** *(Người quyết định mua & dữ liệu)* | Giữ hài lòng · Ủng hộ có điều kiện | **Được:** tiết kiệm chi phí tuyển dụng (gói 2,5 triệu/tháng + 9k/CV vượt mức, thấp hơn nhiều lương HR).<br>**Mất:** chi phí bản quyền và rủi ro gián đoạn tuyển dụng theo mùa vụ dự án. | Giá gói tăng mạnh khi tuyển cao điểm hoặc kết quả pilot không đủ thuyết phục để trả phí. | Gửi bản tóm tắt 1 trang về gói giá kết hợp (kèm trần so sánh 46,2% lương HR) và báo cáo ROI thực tế sau 60 ngày chạy thử. | Trước khi ký pilot & mốc ngày 60 |
+| **Quản trị ATS / IT nội bộ SME** *(Nguồn dữ liệu & giữ cửa kỹ thuật)* | Giữ hài lòng · Thận trọng | **Được:** giảm yêu cầu trích xuất dữ liệu thủ công lặp lại.<br>**Mất:** phát sinh công tích hợp, phân quyền và bảo trì kết nối ATS. | Phải tích hợp API phức tạp vào hệ thống ATS đang chạy hoặc phát sinh sự cố bảo mật hạ tầng. | Giai đoạn pilot dùng quy trình xuất file/hàng chờ duyệt độc lập (chưa đụng sâu ATS) kèm tài liệu phân quyền tối thiểu. | Tuần 1 (trước khi lấy dữ liệu pilot) |
+| **Chuyên viên HR (HR Recruiter) SME** *(Người dùng trực tiếp hằng ngày)* | Thông tin đầy đủ · Ủng hộ | **Được:** giảm áp lực lọc ~250 CV/tháng, có sẵn 5 câu hỏi phỏng vấn sơ bộ.<br>**Mất:** tốn thời gian học công cụ mới và sửa điểm nếu AI chấm chưa sát. | Giao diện phức tạp hoặc AI chấm lệch nhiều khiến mất thêm thời gian rà soát lại từ đầu. | Tổ chức hướng dẫn nhanh 30 phút, thu phản hồi hằng tuần về số ca sửa điểm > ±10đ để tinh chỉnh khung năng lực ngay. | Tuần 4 (mở Mức 0) & cập nhật hằng tuần |
+| **Ứng viên kỹ thuật (Dev/QA/BA/PM)** *(Người bị ảnh hưởng)* | Theo dõi · Trung lập | **Được:** được phản hồi sàng lọc nhanh và đánh giá theo khung năng lực rõ ràng.<br>**Mất:** lo bị đánh giá thiên vị bởi máy hoặc lộ thông tin cá nhân trong CV. | Không biết CV bị AI xử lý và không có cơ chế khiếu nại nếu bị loại oan. | Ghi rõ thông báo có AI hỗ trợ sơ tuyển từ Mức 0 (Luật AI Điều 11), ẩn danh PII trước khi chấm và duy trì quyền yêu cầu HR xem lại. | Áp dụng xuyên suốt từ ngày 30 (Mức 0) |

@@ -1,16 +1,18 @@
 # Thông tin nhóm
 
-- Tên nhóm [điền]
-- Trưởng nhóm và tài khoản GitHub [điền]
-- Tên dự án, mô tả ngắn và giai đoạn hiện tại [điền]
-- Link repo chung của nhóm [điền]
+- **Tên nhóm:** 4CE
+- **Trưởng nhóm và tài khoản GitHub:** Nguyễn Hoàng Anh (`@hoanganhchimxanh`)
+- **Tên dự án, mô tả ngắn và giai đoạn hiện tại:** **Trợ lý AI sàng lọc CV kỹ thuật cho SME phần mềm** — AI ẩn danh PII, chấm điểm CV kỹ thuật (Dev, QA, BA, PM) theo khung năng lực riêng kèm trích dẫn bằng chứng và gợi ý 5 câu hỏi phỏng vấn sơ bộ cho phòng HR. Hiện ở giai đoạn chuẩn bị **Pilot 90 ngày** trên 5 SME phần mềm (Mức 0 → Mức 1).
+- **Link repo chung của nhóm:** https://github.com/hoanganhchimxanh/K5-L3-Track1-Day25-4CE-Team-Stakeholder-Management
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | [điền] | [điền] | [điền] | [điền] |
+| 1 | Nguyễn Hoàng Anh | 2A202603385 | Trưởng nhóm (Người làm thứ 1) | Chốt thông tin dự án (`README.md`, khung `TEAM.md`), phụ trách chính **Bài 1 · Stakeholder** (`report/team/01-stakeholder.md`) và phần cá nhân |
+| 2 | Nguyễn Thị Hồng Hạnh | 2A202603537 | Thành viên (Người làm thứ 2) | Phụ trách chính **Bài 2 · Pitch + RACI** (`report/team/02-pitch-raci.md`) và phần cá nhân |
+| 3 | Nguyễn Minh Quân | 2A202603794 | Thành viên (Người làm thứ 3) | Phụ trách chính **Bài 3 · Thiết kế AI Team** (`report/team/03-ai-team.md`) và phần cá nhân |
+| 4 | Nguyễn Ngọc Quang | 2A202603773 | Thành viên (Người làm thứ 4) | Phụ trách chính **Bài 4 · Team Health & Growth Plan** (`report/team/04-team-health-growth.md`), rà soát tổng thể 4 bài & chốt nộp |
 
 ## Sử dụng AI
 
@@ -18,14 +20,32 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
-| [điền] | [điền] | [điền] |
+| Antigravity (Gemini) | Nguyễn Hoàng Anh dùng để tổng hợp thông tin dự án từ bài Day 23 & Day 24, lập kế hoạch chia việc (`chiaviec.md`), gợi ý cấu trúc ma trận stakeholder & chiến lược Bài 1 và đối chiếu tiêu chí `RUBRIC.md`. | Đối chiếu lại toàn bộ số liệu kinh tế/lộ trình với file gốc Day 23 (`3-lo-trinh-ba-tang.md`, `5-slide-lanh-dao.md`) và Day 24 (`slide-trinh-bay.md`), kiểm tra không bịa số liệu và đánh dấu rõ giả định cần xác minh trong pilot. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
-Mỗi thành viên thêm một mục theo mẫu sau.
+Mỗi thành viên điền đầy đủ mục của mình theo mẫu dưới đây.
 
-### HoVaTenKhongDau-MSSV
+### NguyenHoangAnh-2A202603385
 
-- Công việc đã làm và phần bài phụ trách [điền]
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
-- Điều đã học hoặc cách áp dụng vào dự án [điền]
+- **Công việc đã làm và phần bài phụ trách:** Chốt bối cảnh dự án chung của nhóm 4CE (tổng hợp từ lộ trình Day 23 và kinh tế sản phẩm Day 24) trong `README.md` và `TEAM.md`; lập bảng phân công nối tiếp cho 4 thành viên (`chiaviec.md`); hoàn thiện **Bài 1 · Sơ đồ stakeholder và chiến lược** (`report/team/01-stakeholder.md`); điền pitch cá nhân 3 câu (`report/working/02-pitch-ca-nhan.md`) và điểm Team Health cá nhân (`report/working/04-diem-ca-nhan.md`).
+- **Bằng chứng đóng góp:** `README.md`, `TEAM.md`, `chiaviec.md`, `report/team/01-stakeholder.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`.
+- **Điều đã học hoặc cách áp dụng vào dự án:** Hiểu rõ sự khác biệt giữa *chức danh cao* và *mức quan tâm hằng ngày* khi xếp ma trận ảnh hưởng – quan tâm (ví dụ Pháp chế/Bảo mật có quyền chặn triển khai dữ liệu CV nhưng không dùng sản phẩm hằng ngày nên thuộc nhóm "Giữ hài lòng", còn HR Recruiter/Tech Lead và Trưởng phòng HR trực tiếp dùng và quyết định độ tin cậy nên phải "Quản lý chặt"). Áp dụng ngay vào pilot 90 ngày bằng cách gắn hành động cụ thể kèm mốc ngày 30/60/90 cho từng mối lo (ẩn danh PII, chống thiên vị, tránh chấm sai kỹ năng kỹ thuật).
+
+### NguyenThiHongHanh-2A202603537
+
+- **Công việc đã làm và phần bài phụ trách:** [điền]
+- **Bằng chứng đóng góp:** [điền tên file hoặc link commit]
+- **Điều đã học hoặc cách áp dụng vào dự án:** [điền]
+
+### NguyenMinhQuan-2A202603794
+
+- **Công việc đã làm và phần bài phụ trách:** [điền]
+- **Bằng chứng đóng góp:** [điền tên file hoặc link commit]
+- **Điều đã học hoặc cách áp dụng vào dự án:** [điền]
+
+### NguyenNgocQuang-2A202603773
+
+- **Công việc đã làm và phần bài phụ trách:** [điền]
+- **Bằng chứng đóng góp:** [điền tên file hoặc link commit]
+- **Điều đã học hoặc cách áp dụng vào dự án:** [điền]

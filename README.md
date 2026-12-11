@@ -19,12 +19,12 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
-| Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
+| Tên nhóm | 4CE |
+| Dự án và việc AI hỗ trợ | **Trợ lý AI sàng lọc CV kỹ thuật cho SME phần mềm:** AI tự động ẩn danh dữ liệu cá nhân (PII), chấm điểm CV kỹ thuật (Dev, QA, BA, PM) theo khung năng lực riêng kèm trích dẫn bằng chứng trong CV và sinh 5 câu hỏi phỏng vấn sơ bộ cho phòng HR. |
+| Người dùng trực tiếp và người có quyền quyết định | **Người dùng trực tiếp:** Chuyên viên tuyển dụng (HR Recruiter) và Tech Lead tại các SME phần mềm. **Người có quyền quyết định:** Giám đốc/Founder SME phần mềm (duyệt chạy thử nghiệm, mở dữ liệu CV, ký mua gói) và Ban lãnh đạo / Giám đốc sản phẩm (duyệt ngân sách pilot 90 ngày, mở rộng hoặc dừng dự án). |
+| Giai đoạn hiện tại | Chuẩn bị **Thử nghiệm nhỏ (Pilot 90 ngày)** trên 5 SME phần mềm (~250 CV/tháng/SME), triển khai Mức 0 (gợi ý, HR duyệt 100%) → Mức 1 (hỗ trợ có duyệt, duyệt 40%), song song xây 3 nền tảng (bộ đề 200 CV chuẩn, bộ lọc PII, bộ 100 cặp CV chống thiên vị). |
+| Vấn đề cần xử lý tiếp | Xin phê duyệt chạy Pilot 90 ngày trên 5 SME kèm cổng kiểm soát PII/thiên vị và cơ chế tạm dừng, để kiểm chứng chất lượng thực tế (thời gian lọc ≤ 6 phút/CV, tỷ lệ HR sửa điểm quá ±10 điểm < 15% trên ≥ 500 CV — giả định cần đo) và doanh thu bình quân ≥ 4,32 triệu đồng/SME (căn cứ mô hình kinh tế CS9 Day 24: biên gộp 74,8%, LTV/CAC 6,3 lần nhưng NPV 24 tháng cơ sở còn âm −311,4 triệu đồng). |
+| Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) · [Phân công chi tiết](chiaviec.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
 
