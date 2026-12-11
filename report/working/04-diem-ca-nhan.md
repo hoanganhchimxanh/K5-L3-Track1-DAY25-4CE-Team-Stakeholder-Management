@@ -6,5 +6,5 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 | --- | ---: | ---: | ---: | ---: | --- |
 | Nguyễn Hoàng Anh (`2A202603385`) | 3 | 3 | 4 | 3 | Đã có lộ trình (Day 23) và mô hình kinh tế CS9 (Day 24) rõ ràng, nhưng chưa có bộ đề 200 CV thật và chưa đo thực tế ẩn danh PII/độ khớp Tech Lead trên 5 SME nên chất lượng AI và tốc độ ra sản phẩm mới ở mức trung bình (3/5). Tinh thần nhóm phối hợp tốt (4/5), phân công nối tiếp rõ. |
 | Nguyễn Thị Hồng Hạnh (`2A202603537`) | 3 | 4 | 4 | 3 | Dự án chưa chạy thử, chưa có số đo thật, nên chất lượng AI và tốc độ ra sản phẩm mới ở mức 3. |
-| Nguyễn Minh Quân (`2A202603794`) | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+| Nguyễn Minh Quân (`2A202603794`) | 2 | 3 | 4 | 2 | Chưa có bộ 200 CV gán nhãn và chưa chạy kiểm thử thực tế ẩn danh PII/100 cặp CV chống thiên vị nên điểm chất lượng AI còn thấp (2/5); đội lõi hiện thiếu Kỹ sư triển khai bám 5 SME khiến vòng lặp thu phản hồi HR/Tech Lead vào bản sửa còn chậm (2/5). Kế hoạch và phân vai rõ (tiến độ 3/5), nhóm phối hợp tốt (tinh thần 4/5). |
 | Nguyễn Ngọc Quang (`2A202603773`) | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |

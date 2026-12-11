@@ -22,6 +22,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | --- | --- | --- |
 | Antigravity (Gemini) | Nguyễn Hoàng Anh dùng để tổng hợp thông tin dự án từ bài Day 23 & Day 24, lập kế hoạch chia việc (`chiaviec.md`), gợi ý cấu trúc ma trận stakeholder & chiến lược Bài 1 và đối chiếu tiêu chí `RUBRIC.md`. | Đối chiếu lại toàn bộ số liệu kinh tế/lộ trình với file gốc Day 23 (`3-lo-trinh-ba-tang.md`, `5-slide-lanh-dao.md`) và Day 24 (`slide-trinh-bay.md`), kiểm tra không bịa số liệu và đánh dấu rõ giả định cần xác minh trong pilot. |
 | Claude Code (Claude) | Nguyễn Thị Hồng Hạnh dùng để soạn nháp Bài 2, pitch cá nhân và phần đóng góp, dựa trên `README.md` và Bài 1. | Duyệt từng đoạn trước khi điền; đối chiếu số liệu với `README.md` và Bài 1, ghi rõ ngưỡng nào là giả định. |
+| Antigravity (Gemini) | Nguyễn Minh Quân dùng để đối chiếu yêu cầu đề bài/Rubric, phác thảo cấu trúc & sơ đồ thiết kế AI team (Bài 3), viết nháp pitch cá nhân và rà soát tính nhất quán với Bài 1, Bài 2. | Tự kiểm tra từng tiêu chí CP3.1–CP3.4 trong `RUBRIC.md`, đối chiếu tên vai trò với bảng RACI Bài 2 và số liệu/giả định với `README.md`, đảm bảo không bịa số liệu chưa đo. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -41,9 +42,9 @@ Mỗi thành viên điền đầy đủ mục của mình theo mẫu dưới đ�
 
 ### NguyenMinhQuan-2A202603794
 
-- **Công việc đã làm và phần bài phụ trách:** [điền]
-- **Bằng chứng đóng góp:** [điền tên file hoặc link commit]
-- **Điều đã học hoặc cách áp dụng vào dự án:** [điền]
+- **Công việc đã làm và phần bài phụ trách:** Phụ trách chính **Bài 3 · Thiết kế AI team** (`report/team/03-ai-team.md`): chọn kiến trúc đội ngũ tập trung, định vị loại team *Stream-aligned* theo Team Topologies, vẽ sơ đồ & bảng khoảng trống vai trò hiện tại/6 tháng khớp với RACI Bài 2 và xếp thứ tự bổ sung 3 vị trí ưu tiên; hoàn thiện pitch cá nhân 3 câu cho Tech Lead / Hiring Manager SME (`report/working/02-pitch-ca-nhan.md`) và chấm điểm Team Health cá nhân (`report/working/04-diem-ca-nhan.md`).
+- **Bằng chứng đóng góp:** `report/team/03-ai-team.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`, `TEAM.md`.
+- **Điều đã học hoặc cách áp dụng vào dự án:** Hiểu rằng thiết kế AI team phải bám sát giai đoạn và ràng buộc nguồn lực thay vì tuyển dàn trải: ở giai đoạn Pilot 90 ngày với áp lực dòng tiền CS9, giữ đội *Stream-aligned* tập trung và bổ sung đúng thứ tự — tự tuyển Kỹ sư triển khai & dữ liệu (gỡ điểm nghẽn hiện trường 5 SME), hợp tác cố vấn Pháp chế/Bảo mật (gỡ Blocker PII/Luật AI), rồi mới thuê ngoài tích hợp ATS sau khi vượt cổng ngày 90 — giúp tăng tốc kiểm chứng mà vẫn kiểm soát chi phí.
 
 ### NguyenNgocQuang-2A202603773
 
