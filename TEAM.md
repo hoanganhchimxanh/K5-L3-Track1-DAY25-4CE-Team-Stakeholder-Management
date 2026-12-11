@@ -21,6 +21,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
 | Antigravity (Gemini) | Nguyễn Hoàng Anh dùng để tổng hợp thông tin dự án từ bài Day 23 & Day 24, lập kế hoạch chia việc (`chiaviec.md`), gợi ý cấu trúc ma trận stakeholder & chiến lược Bài 1 và đối chiếu tiêu chí `RUBRIC.md`. | Đối chiếu lại toàn bộ số liệu kinh tế/lộ trình với file gốc Day 23 (`3-lo-trinh-ba-tang.md`, `5-slide-lanh-dao.md`) và Day 24 (`slide-trinh-bay.md`), kiểm tra không bịa số liệu và đánh dấu rõ giả định cần xác minh trong pilot. |
+| Claude Code (Claude) | Nguyễn Thị Hồng Hạnh dùng để soạn nháp Bài 2, pitch cá nhân và phần đóng góp, dựa trên `README.md` và Bài 1. | Duyệt từng đoạn trước khi điền; đối chiếu số liệu với `README.md` và Bài 1, ghi rõ ngưỡng nào là giả định. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -34,9 +35,9 @@ Mỗi thành viên điền đầy đủ mục của mình theo mẫu dưới đ�
 
 ### NguyenThiHongHanh-2A202603537
 
-- **Công việc đã làm và phần bài phụ trách:** [điền]
-- **Bằng chứng đóng góp:** [điền tên file hoặc link commit]
-- **Điều đã học hoặc cách áp dụng vào dự án:** [điền]
+- **Công việc đã làm và phần bài phụ trách:** Phụ trách Bài 2 · Pitch và RACI: chọn stakeholder chính (Founder SME), chốt mối lo, pitch, phản biện và bảng RACI 5 dòng; viết pitch cá nhân cho Pháp chế & Bảo mật và chấm điểm Team Health cá nhân.
+- **Bằng chứng đóng góp:** `report/team/02-pitch-raci.md` (commit `1b8024f`), `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`.
+- **Điều đã học hoặc cách áp dụng vào dự án:** Trong RACI, mỗi việc chỉ có một người chịu trách nhiệm cuối, và AI không bao giờ là người đó.
 
 ### NguyenMinhQuan-2A202603794
 
