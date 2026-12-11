@@ -3,7 +3,7 @@
 - **Tên nhóm:** 4CE
 - **Trưởng nhóm và tài khoản GitHub:** Nguyễn Hoàng Anh (`@hoanganhchimxanh`)
 - **Tên dự án, mô tả ngắn và giai đoạn hiện tại:** **Trợ lý AI sàng lọc CV kỹ thuật cho SME phần mềm** — AI ẩn danh PII, chấm điểm CV kỹ thuật (Dev, QA, BA, PM) theo khung năng lực riêng kèm trích dẫn bằng chứng và gợi ý 5 câu hỏi phỏng vấn sơ bộ cho phòng HR. Hiện ở giai đoạn chuẩn bị **Pilot 90 ngày** trên 5 SME phần mềm (Mức 0 → Mức 1).
-- **Link repo chung của nhóm:** https://github.com/hoanganhchimxanh/K5-L3-Track1-Day25-4CE-Team-Stakeholder-Management
+- **Link repo chung của nhóm:** https://github.com/hoanganhchimxanh/K5-L3-Track1-DAY25-4CE-Team-Stakeholder-Management
 
 ## Thành viên
 
@@ -33,7 +33,7 @@ Mỗi thành viên điền đầy đủ mục của mình theo mẫu dưới đ�
 
 - **Công việc đã làm và phần bài phụ trách:** Chốt bối cảnh dự án chung của nhóm 4CE (tổng hợp từ lộ trình Day 23 và kinh tế sản phẩm Day 24) trong `README.md` và `TEAM.md`; lập bảng phân công nối tiếp cho 4 thành viên (`chiaviec.md`); hoàn thiện **Bài 1 · Sơ đồ stakeholder và chiến lược** (`report/team/01-stakeholder.md`); điền pitch cá nhân 3 câu (`report/working/02-pitch-ca-nhan.md`) và điểm Team Health cá nhân (`report/working/04-diem-ca-nhan.md`).
 - **Bằng chứng đóng góp:** `README.md`, `TEAM.md`, `chiaviec.md`, `report/team/01-stakeholder.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`.
-- **Điều đã học hoặc cách áp dụng vào dự án:** Hiểu rõ sự khác biệt giữa *chức danh cao* và *mức quan tâm hằng ngày* khi xếp ma trận ảnh hưởng – quan tâm (ví dụ Pháp chế/Bảo mật có quyền chặn triển khai dữ liệu CV nhưng không dùng sản phẩm hằng ngày nên thuộc nhóm "Giữ hài lòng", còn HR Recruiter/Tech Lead và Trưởng phòng HR trực tiếp dùng và quyết định độ tin cậy nên phải "Quản lý chặt"). Áp dụng ngay vào pilot 90 ngày bằng cách gắn hành động cụ thể kèm mốc ngày 30/60/90 cho từng mối lo (ẩn danh PII, chống thiên vị, tránh chấm sai kỹ năng kỹ thuật).
+- **Điều đã học hoặc cách áp dụng vào dự án:** Hiểu rõ sự khác biệt giữa *chức danh cao* và *mức quan tâm hằng ngày* khi xếp ma trận ảnh hưởng – quan tâm (ví dụ Pháp chế/Bảo mật có quyền chặn triển khai dữ liệu CV nhưng không dùng sản phẩm hằng ngày nên thuộc nhóm "Giữ hài lòng", còn Tech Lead và Trưởng phòng HR trực tiếp dùng và quyết định độ tin cậy nên phải "Quản lý chặt"). Áp dụng ngay vào pilot 90 ngày bằng cách gắn hành động cụ thể kèm mốc ngày 30/60/90 cho từng mối lo (ẩn danh PII, chống thiên vị, tránh chấm sai kỹ năng kỹ thuật).
 
 ### NguyenThiHongHanh-2A202603537
 
